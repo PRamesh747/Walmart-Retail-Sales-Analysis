@@ -1,0 +1,34 @@
+# Python environments
+my_pro/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+.ipynb_checkpoints/
+
+# Dataset files - exclude until licence is confirmed
+*.csv
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+my_pro/
